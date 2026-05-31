@@ -1,0 +1,9 @@
+<svg class="story-seperator" width="64" height="460" viewBox="0 0 64 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+<line x1="33" y1="-4.14802e-08" x2="33" y2="460" stroke="#E6E2CF" stroke-width="2"/>
+<rect width="64" height="96" transform="translate(0 32)" fill="#FFFEF7"/>
+<rect x="1.41421" y="80" width="43.2548" height="43.2548" transform="rotate(-45 1.41421 80)" fill="#FFFEF7" stroke="#EAD576" stroke-width="2"/>
+<rect x="16.9689" y="80" width="20.8555" height="20.8555" transform="rotate(-45 16.9689 80)" fill="#FFFEF7" stroke="#EAD576" stroke-width="2"/>
+<rect width="64" height="96" transform="translate(0 332)" fill="#FFFEF7"/>
+<rect x="1.41421" y="380" width="43.2548" height="43.2548" transform="rotate(-45 1.41421 380)" fill="#FFFEF7" stroke="#EAD576" stroke-width="2"/>
+<rect x="16.9689" y="380" width="20.8555" height="20.8555" transform="rotate(-45 16.9689 380)" fill="#FFFEF7" stroke="#EAD576" stroke-width="2"/>
+</svg>

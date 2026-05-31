@@ -1,0 +1,32 @@
+
+
+
+
+*{
+	padding: 0px;
+	margin: 0px;
+}
+
+
+
+body{
+	background-color: #FFFEF7;
+	font-family: "Playfair Display";
+}
+
+	body > section{
+		position: relative;
+	}
+
+
+button{
+	cursor: pointer;
+}
+
+
+.url-fragment{
+	display: block;
+	position: absolute;
+		top: -128px;
+		left: 0px;
+}
